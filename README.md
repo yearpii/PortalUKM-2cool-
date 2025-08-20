@@ -84,9 +84,5 @@ InfoUKM/
 
 > **Catatan:** API WAHA (WhatsApp API) yang digunakan pada beberapa fitur tidak dapat dijalankan di hosting gratis biasa karena memerlukan server yang aktif 24/7.
 
-## 📜 Lisensi
-
-Proyek ini dilisensikan di bawah [MIT License](LICENSE).
-
 ---
 Dibuat dengan oleh Team 2cool
